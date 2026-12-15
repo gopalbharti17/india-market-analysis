@@ -1,19 +1,19 @@
 ticker,name,sector,market_cap_cr,price,roe,roa,profit_margin,debt_to_equity,earnings_growth,revenue_growth,pe,forward_pe,pb,dividend_yield,six_month_return,pct_from_52w_high,above_200dma,quality_score,growth_score,valuation_score,momentum_score,rank_scope,total_score
-AXISBANK.NS,AXIS BANK LIMITED,Financial Services,455835.2809984,1462.9,13.88,1.56,37.02,,39.0,21.1,15.265574,11.990984,1.9691536,0.07,,,False,50.0,87.5,100.0,0.0,"sector (Financial Services, n=4)",61.9
-ITC.NS,ITC LTD,Consumer Defensive,376732.909568,300.6,26.79,15.26,24.44,0.683,-18.8,3.9,20.120483,18.243746,5.2858324,5.24,,,False,88.88888888888887,33.33333333333333,100.0,0.0,"sector (Consumer Defensive, n=3)",60.0
-RELIANCE.NS,RELIANCE INDUSTRIES LTD,Energy,1737163.3811456,1283.7,8.76,3.9,6.85,44.325,40.7,29.8,21.19016,17.510221,1.8393329,0.47,,,False,38.095238095238095,92.85714285714286,100.0,0.0,whole-list fallback (small sector group),59.6
-TCS.NS,TATA CONSULTANCY SERV LT,Technology,945948.9308672,2614.5,45.57,23.79,18.22,9.83,15.0,11.2,18.32679,16.28069,7.9500947,1.81,,,False,83.33333333333333,100.0,37.5,0.0,"sector (Technology, n=4)",59.4
-MARUTI.NS,MARUTI SUZUKI INDIA LTD.,Consumer Cyclical,429316.6891008,13655.0,12.89,5.87,6.46,0.076,-26.4,26.0,31.916883,24.872583,3.938484,1.02,,,False,52.38095238095238,57.14285714285714,85.71428571428571,0.0,whole-list fallback (small sector group),51.4
-WIPRO.NS,WIPRO LTD,Technology,194127.2264704,196.2,15.94,7.26,13.58,27.753,4.5,9.1,15.412412,14.208979,2.442121,4.05,,,False,33.333333333333336,62.5,100.0,0.0,"sector (Technology, n=4)",50.6
-HINDUNILVR.NS,HINDUSTAN UNILEVER LTD.,Consumer Defensive,513338.7169792,2184.8,21.56,10.78,22.03,3.405,3.9,12.2,48.50799,40.93603,10.516688,1.86,,,False,55.55555555555554,66.66666666666666,66.66666666666666,0.0,"sector (Consumer Defensive, n=3)",50.0
-NESTLEIND.NS,NESTLE INDIA LIMITED,Consumer Defensive,248231.9130624,1287.3,79.86,25.43,15.97,8.035,35.8,20.3,60.865253,51.77521,42.9329,0.93,,,False,55.55555555555554,100.0,33.33333333333333,0.0,"sector (Consumer Defensive, n=3)",50.0
-INFY.NS,INFOSYS LIMITED,Technology,481704.4897792,1189.2,29.95,16.15,16.22,8.567,-0.0,1.4,15.744737,14.912898,4.9428015,4.32,,,False,75.0,25.0,75.0,0.0,"sector (Technology, n=4)",47.5
-KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,519797.997568,522.4,11.83,2.11,28.74,,26.2,20.7,24.207602,21.10523,2.6647625,0.12,,,False,75.0,62.5,37.5,0.0,"sector (Financial Services, n=4)",47.5
-HDFCBANK.NS,HDFC BANK LTD,Financial Services,1350553.829376,875.0,11.0,1.66,26.53,,21.3,80.8,19.125683,14.265623,2.2160933,1.5,,,False,37.5,62.5,75.0,0.0,"sector (Financial Services, n=4)",45.6
-ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1206271.1349248,1678.4,16.49,2.1,27.84,,22.1,15.8,20.611568,17.07321,3.0842226,0.72,,,False,87.5,37.5,37.5,0.0,"sector (Financial Services, n=4)",45.0
-BHARTIARTL.NS,BHARTI AIRTEL LIMITED,Communication Services,1258059.988992,2016.3,21.39,8.57,13.55,100.02,26.0,16.7,39.69876,24.28013,7.955855,1.19,,,False,66.66666666666667,50.0,50.0,0.0,whole-list fallback (small sector group),45.0
-LT.NS,LARSEN & TOUBRO LTD.,Industrials,574501.7356288,4175.5,17.88,4.62,5.79,105.287,32.5,16.9,32.163765,23.16156,5.082664,0.91,,,False,33.33333333333333,67.85714285714286,71.42857142857143,0.0,whole-list fallback (small sector group),44.8
-ASIANPAINT.NS,ASIAN PAINTS LIMITED,Basic Materials,251951.579136,2628.7,23.02,11.23,12.53,20.508,7.5,16.9,52.09473,43.47851,11.591052,1.1,,,False,76.19047619047619,53.57142857142857,28.57142857142857,0.0,whole-list fallback (small sector group),43.4
-HCLTECH.NS,HCL TECHNOLOGIES LTD,Technology,411677.753344,1521.0,24.65,13.13,13.25,7.905,10.8,2.2,22.50333,18.98844,5.4966474,3.12,,,False,58.333333333333336,62.5,37.5,0.0,"sector (Technology, n=4)",42.5
-SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,477707.5802112,1991.0,13.1,8.2,17.79,3.619,-36.2,11.9,43.56674,31.943209,5.3428297,0.83,,,False,76.19047619047619,21.428571428571427,50.0,0.0,whole-list fallback (small sector group),40.7
-TITAN.NS,TITAN COMPANY LIMITED,Consumer Cyclical,423177.0144768,4769.2,45.27,9.66,7.46,218.562,113.6,10.1,60.19437,53.82998,23.179138,0.31,,,False,57.14285714285714,57.14285714285714,14.285714285714285,0.0,whole-list fallback (small sector group),35.0
+RELIANCE.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+TCS.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+HDFCBANK.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+INFY.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+ICICIBANK.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+ITC.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+LT.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+BHARTIARTL.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+ASIANPAINT.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+MARUTI.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+SUNPHARMA.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+TITAN.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+WIPRO.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+HCLTECH.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+AXISBANK.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+KOTAKBANK.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+HINDUNILVR.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
+NESTLEIND.NS,,Unknown,,,,,,,,,,,,,,,False,,,,0.0,"sector (Unknown, n=18)",40.0
